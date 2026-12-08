@@ -1,0 +1,7 @@
+build/
+*.vcd
+*.vvp
+*.lxt
+*.raw
+*.out
+.DS_Store
